@@ -18,13 +18,13 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "@hashrate-autopilot/shared": "workspace:*",
-    "@lingui/core": "^6.12.0",
-    "@lingui/react": "^6.12.0",
-    "@tanstack/react-query": "^5.108.2",
-    "fflate": "^0.8.3",
+    "@lingui/core": "^6.13.0",
+    "@lingui/react": "^6.13.0",
+    "@tanstack/react-query": "^5.108.7",
+    "fflate": "^0.8.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^8.5.2"
+    "react-router": "^8.5.4"
   },
   "devDependencies": {
     "@babel/core": "^8.1.3",
